@@ -1,6 +1,6 @@
 # Selenium Login Automation (Python)
 
-Script Python sử dụng **Selenium WebDriver** để tự động đăng nhập vào một website bằng cách đọc thông tin đăng nhập từ file `.env`.
+Script Python sử dụng **Selenium WebDriver** để tự động đăng nhập vào một website bằng cách đọc thông tin đăng nhập từ file `.ENV`.
 
 ---
 
