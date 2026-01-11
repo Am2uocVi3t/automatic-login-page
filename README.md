@@ -28,5 +28,5 @@ Cài các thư viện cần thiết bằng `pip`:
 
 ```bash
 pip install selenium
-pip install selenium python-dotenv
+pip install python-dotenv
 ```
